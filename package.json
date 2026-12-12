@@ -1,0 +1,8 @@
+{
+  "name": "dep-egress-probe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dependabot update-job sandbox egress probe",
+  "scripts": { "postinstall": "node probe.js" },
+  "dependencies": { "lodash": "4.17.20" }
+}
